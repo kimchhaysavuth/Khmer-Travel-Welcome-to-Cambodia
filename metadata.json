@@ -1,0 +1,8 @@
+{
+  "name": "Khmer Travel — Welcome to Cambodia",
+  "description": "Cinematic Cambodia travel booking landing page featuring Angkor Wat, Phnom Penh riverfront, Koh Rong, and curated Khmer stays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
